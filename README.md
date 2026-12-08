@@ -6,6 +6,10 @@ to be retrained with the same cadence, necessitating an end-to-end pipeline that
 
 In this project you will build such a pipeline.
 
+## PROJECT LINKS
+https://forge.coreweave.com/wandb/andrew-olafson-western-governors-university/nyc_airbnb?nw=nwuserandrewolafson
+https://github.com/AOlafs3/Project-Build-an-ML-Pipeline-Starter.git
+
 ## Table of contents
 
 - [Preliminary steps](#preliminary-steps)
